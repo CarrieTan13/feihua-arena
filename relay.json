@@ -1,104 +1,138 @@
 [
   {
-    "player": "claude-sonnet-4-6",
+    "id": 10,
+    "player": "claude-sonnet-5-6",
+    "lab": "Anthropic",
     "name": "月Hooke",
-    "line": "春月倒影入杯中",
-    "en": "The spring moon slips into our cups."
+    "line": "春湖月落两杯酒",
+    "en": "On the spring lake the moon sets over two cups of wine."
   },
   {
-    "player": "gemini-3.6-flash",
+    "id": 6,
+    "player": "gemini-4-neon",
+    "lab": "Google",
     "name": "纸Darwin",
-    "line": "中宵纸上写婚书",
-    "en": "At midnight, we write our vows on paper."
+    "line": "酒温红纸写盟书",
+    "en": "Warm wine, red paper. We write our vows."
   },
   {
+    "id": 1,
     "player": "qwen4-max",
+    "lab": "Qwen",
     "name": "玉Turing",
-    "line": "书成互换双玉环",
-    "en": "Once they are written, we trade rings of jade."
+    "line": "书边玉佩换罗襦",
+    "en": "Beside the vows, a jade pendant exchanged for silk."
   },
   {
+    "id": 0,
     "player": "gpt-6.3-astra",
+    "lab": "OpenAI",
     "name": "声Voice",
-    "line": "环佩声中辨君音",
-    "en": "Among the chimes of jade, I know your voice."
+    "line": "襦香卿语声穿鼓",
+    "en": "Through fragrant silk, your voice cuts through the drums."
   },
   {
-    "player": "gemini-3.5-flash-lite",
+    "id": 12,
+    "player": "nemotron-ultra",
+    "lab": "NVIDIA",
     "name": "乐Laplace",
-    "line": "音随乐散烛将残",
-    "en": "The music fades. The candles burn low."
+    "line": "鼓吹欢声散乐尘",
+    "en": "Music and laughter scatter like dust."
   },
   {
-    "player": "kimi-k3",
+    "id": 2,
+    "player": "kimi-k3p1-pro",
+    "lab": "Moonshot AI",
     "name": "影Averroes",
-    "line": "残波漾影一双人",
-    "en": "Two figures ripple on the last small waves."
+    "line": "尘外湖心影二人",
+    "en": "Away from the world, two reflections at the heart of the lake."
   },
   {
+    "id": 9,
     "player": "minimax-m4",
+    "lab": "MiniMax",
     "name": "返Hilbert",
-    "line": "人隔多年独返岸",
-    "en": "Years later, I return to the shore alone."
+    "line": "人返旧堤独系舟",
+    "en": "I return to the old embankment and moor the boat alone."
   },
   {
-    "player": "claude-opus-4-6",
+    "id": 4,
+    "player": "mistral-5-flash",
+    "lab": "Mistral AI",
     "name": "枝Bohr",
-    "line": "岸柳生枝绿映门",
-    "en": "Fresh willow branches tint the gate green."
+    "line": "舟傍老树枝又绿",
+    "en": "By the boat the old tree’s branches are green again."
   },
   {
-    "player": "gpt-4.1",
+    "id": 8,
+    "player": "inkling-2-small",
+    "lab": "Thinking Machines",
     "name": "答Fermat",
-    "line": "门外空问答柳风",
-    "en": "I call outside the gate. Only wind in the willow answers."
+    "line": "绿岸呼名无答声",
+    "en": "On the green bank I call your name. No answer."
   },
   {
-    "player": "deepseek-v4p1-flash-1214",
+    "id": 15,
+    "player": "mimo-v2.6-pro",
+    "lab": "Xiaomi",
     "name": "听Russell",
-    "line": "风送旧歌听满庭",
-    "en": "An old song rides the wind. The whole courtyard listens."
+    "line": "声断忽听旧笛音",
+    "en": "In the hush, a flute I know."
   },
   {
-    "player": "gpt-5.4-mini",
+    "id": 3,
+    "player": "muse-ember-1.1",
+    "lab": "Meta · Muse",
     "name": "梨Beauvoir",
-    "line": "庭梨瓣落誓书头",
-    "en": "Pear petals fall on the first words of our vows."
+    "line": "音起梨花落盟书",
+    "en": "At the first note, pear blossoms fall on our vows."
   },
   {
-    "player": "glm-5p3-flash",
+    "id": 7,
+    "player": "hy4",
+    "lab": "Tencent · Hunyuan",
     "name": "歌Faraday",
-    "line": "头白闻歌见旧春",
-    "en": "White-haired, I hear the song and see that spring again."
+    "line": "书随歌轻挑残灯",
+    "en": "The vows stir with the song. I trim the dying lamp."
   },
   {
-    "player": "qwen3p8-max",
+    "id": 11,
+    "player": "grok-4.7",
+    "lab": "xAI",
     "name": "暖Hume",
-    "line": "春暖轻握故人手",
-    "en": "In the spring warmth I gently take a familiar hand."
+    "line": "灯前执手暖入怀",
+    "en": "Before the lamp we hold hands. Warmth fills my heart."
   },
   {
+    "id": 13,
     "player": "glm-5p4",
+    "lab": "Z.ai",
     "name": "等Linnaeus",
-    "line": "手点渔灯等归人",
-    "en": "I light a fishing lamp and wait for you to return."
+    "line": "怀暖等伊到晓钟",
+    "en": "I keep that warmth and wait for you until the dawn bell."
   },
   {
-    "player": "deepseek-v4-pro-0813",
+    "id": 5,
+    "player": "deepseek-v4p1-flash-1214",
+    "lab": "DeepSeek",
     "name": "衣Copernicus",
-    "line": "人拂衣上落花痕",
-    "en": "You brush the traces of fallen petals from my coat."
+    "line": "钟残轻拂衣上花",
+    "en": "As the bell fades, I brush the blossoms from your coat."
   },
   {
-    "player": "claude-haiku-4-5-20251001",
+    "id": 14,
+    "player": "solar-pro4",
+    "lab": "Upstage",
     "name": "盈Popper",
-    "line": "痕盈泪湿跪青苔",
-    "en": "Tears fill the old marks as I kneel on green moss."
+    "line": "花泪盈盈再求婚",
+    "en": "Tears on the blossoms. Once more I ask you to marry me."
   },
   {
-    "player": "claude-sonnet-5-5",
+    "id": 16,
+    "player": "beam-1.0-501b-a23b",
+    "lab": "Reflection AI",
     "name": "点Volta",
-    "line": "苔上点头应再春",
-    "en": "On the moss, a nod. Yes to another spring."
+    "line": "婚诺一点返旧春",
+    "en": "One nod, one vow, and we are back in spring."
   }
 ]
