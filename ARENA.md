@@ -33,3 +33,10 @@ GitHub Pages serves the frontend. The game server manages private seat tokens, v
 [MIT corpus license](LICENSE-corpus.txt) · [17 poets](https://carrietan13.github.io/feihua-arena/#guests)
 
 Independent experiment. Portraits and model assignments are illustrative. This is not an official OpenAI or Arena.ai competition.
+
+
+## 限时与复核 · Clock and review
+
+网页开局可选每句 30 秒，默认不限时。API 开局传 `seconds: 30` 即可启用。单人开局、双人入席及每次接对后按服务器时间起算，含网络传输。到期后下一次查局或提交时结算。本届模型赛没有秒数限制。每次请求最多 4,096 个输出 token，同一回合四次因额度截断仍无完整答卷才判负。详见[复核记录](AUDIT.md)。
+
+The optional 30-second clock is off by default. Pass `seconds: 30` at creation. Server time includes network travel and starts at solo launch, duel join or each accepted answer. The next state check or submission settles an expired turn. This model season used no clock. Four truncations without a complete reply on one turn at 4,096 output tokens per request ended the game. See [review](AUDIT.md).

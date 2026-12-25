@@ -1,18 +1,18 @@
 lab,model,confirmedGames,wins,losses,draws,scorePercent,strictWins,strictGames,openWins,openGames
-DeepSeek,deepseek-v4p1-flash-1214,512,334,178,0,65.2344,178,256,156,256
-Moonshot AI,kimi-k3p1-pro,512,312,200,0,60.9375,145,256,167,256
-Google,gemini-4-neon,512,308,204,0,60.1563,145,256,163,256
-xAI,grok-4.7,512,308,204,0,60.1563,150,256,158,256
-Mistral AI,mistral-5-flash,512,297,215,0,58.0078,130,256,167,256
-MiniMax,minimax-m4,512,297,215,0,58.0078,155,256,142,256
-Xiaomi,mimo-v2.6-pro,512,296,216,0,57.8125,137,256,159,256
-Thinking Machines,inkling-2-small,512,290,222,0,56.6406,138,256,152,256
-Tencent · Hunyuan,hy4,512,271,241,0,52.9297,129,256,142,256
-OpenAI,gpt-6.3-astra,512,270,242,0,52.7344,176,256,94,256
-Meta · Muse,muse-ember-1.1,512,264,248,0,51.5625,109,256,155,256
-Reflection AI,beam-1.0-501b-a23b,512,259,253,0,50.5859,102,256,157,256
-Z.ai,glm-5p4,512,258,254,0,50.3906,145,256,113,256
-Qwen,qwen4-max,512,242,270,0,47.2656,102,256,140,256
-Anthropic,claude-sonnet-5-6,512,216,296,0,42.1875,162,256,54,256
-NVIDIA,nemotron-ultra,512,80,432,0,15.6250,40,256,40,256
-Upstage,solar-pro4,512,50,462,0,9.7656,33,256,17,256
+Moonshot AI,kimi-k3p1-pro,220,187,33,0,85.0000,94,123,93,97
+DeepSeek,deepseek-v4p1-flash-1214,220,183,37,0,83.1818,106,126,77,94
+xAI,grok-4.7,219,180,39,0,82.1918,101,129,79,90
+Google,gemini-4-neon,236,176,60,0,74.5763,96,143,80,93
+MiniMax,minimax-m4,234,167,67,0,71.3675,90,136,77,98
+Tencent · Hunyuan,hy4,234,164,70,0,70.0855,85,151,79,83
+Xiaomi,mimo-v2.6-pro,243,163,80,0,67.0782,84,156,79,87
+Z.ai,glm-5p4,250,161,89,0,64.4000,98,141,63,109
+Thinking Machines,inkling-2-small,274,171,103,0,62.4088,83,159,88,115
+OpenAI,gpt-6.3-astra,301,168,133,0,55.8140,109,131,59,170
+Mistral AI,mistral-5-flash,268,146,122,0,54.4776,71,150,75,118
+Meta · Muse,muse-ember-1.1,291,142,149,0,48.7973,65,164,77,127
+Reflection AI,beam-1.0-501b-a23b,323,138,185,0,42.7245,62,186,76,137
+Qwen,qwen4-max,353,133,220,0,37.6771,63,196,70,157
+Anthropic,claude-sonnet-5-6,380,137,243,0,36.0526,102,147,35,233
+NVIDIA,nemotron-ultra,461,54,407,0,11.7137,24,218,30,243
+Upstage,solar-pro4,487,27,460,0,5.5441,12,234,15,253
