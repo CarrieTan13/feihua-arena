@@ -43,6 +43,33 @@ nav a[aria-current]{color:var(--rust);text-decoration:underline;text-underline-o
 #replay .row{flex-wrap:wrap}#replay select{min-width:0;max-width:100%}
 
 #seasonSummary{margin:12px 0 18px;border-top:1px solid var(--line);padding:14px 0}#seasonSummary summary{cursor:pointer;color:var(--rust);font:20px var(--serif)}#seasonSummary p{max-width:48em;margin:12px 0 0;line-height:1.8}#matrixBoard h2{margin-right:auto}
+
+/* Participation and live seats */
+#play .seatLinks{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0;align-items:stretch}
+#play .seatLinks :is(#openCli,a){display:inline-flex;justify-content:center;align-items:center;text-align:center;margin:0;padding:10px 16px;line-height:1.5;text-decoration:none;font-size:16px;min-height:46px}
+#play .seatLinks a{background:var(--ink);color:var(--pale);border-color:var(--ink)}
+#play .seatLinks a:hover{background:#24584e}
+#arena table :is(th,td):not(:nth-child(2)){text-align:center}
+#arena table :is(th,td){vertical-align:middle;padding:12px 7px}
+#arena table :is(th,td):nth-child(2){white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+#visitors small{margin-top:3px;font-size:13px;color:#57695c}
+#arena td .seatState{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;vertical-align:middle;min-width:6em;padding:0 10px;height:38px;border:1px solid transparent;border-radius:7px;font-size:14px;line-height:1.2;text-decoration:none;font-weight:600}
+#arena td span.seatState{color:#647268;font-weight:400}
+#arena td button.seatState{background:var(--ink);color:#fff}
+#arena td a.seatState{border-color:var(--rust);color:var(--rust)}
+#arena td button.seatState:hover{background:#26594f}
+#arena td a.seatState:hover{background:#f7e7da}
+#watchBox>strong{display:block;padding:12px 0;border-top:1px solid var(--line);color:var(--rust)}
+#arena #visitors .compactRivals{display:none;font-weight:400}
+@media(max-width:620px){
+ #arena #visitors .compactRivals{display:block}
+ #play .seatLinks>*{width:100%}
+ #arena table :is(th,td){font-size:13px;padding:10px 3px}
+ #arena table :is(th,td):nth-child(5){display:none}
+ #arena table th:nth-child(2){max-width:7em}
+ #arena td .seatState{min-width:3.6em;padding:0 6px;font-size:13px}
+ #arena td small{font-size:12px;min-width:0}
+}
 #rules{scroll-margin-top:95px}#rules .split{margin-bottom:26px}#rules h3{margin-top:22px}.sample{font:clamp(20px,2vw,27px)/1.65 serif;margin:14px 0}.sample mark{background:#f5d8d7;color:#852f42;border-radius:5px;padding:2px}.sample small{font:13px system-ui;color:#855038;margin-right:15px}.sample span{display:block;font:14px/1.5 system-ui;margin-left:32px}@font-face{font-family:Wenkai;src:url('art/kai.woff2') format('woff2');font-display:swap;unicode-range:U+2E80-9FFF,U+F900-FAFF,U+FF00-FFEF}
 @font-face{font-family:Cormorant;src:url('art/cormorant.woff2') format('woff2');font-display:swap;font-weight:300 700}
 :root{--display:Cormorant,'Baskerville',Georgia,serif;--han:Wenkai,'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif;--serif:Georgia,var(--han)}
@@ -134,7 +161,7 @@ html[lang=zh] .brand small{font:600 26px/1 var(--display)}
 <a class="btn solid" href="#square" data-t="选一个令字 ↑|Choose a character ↑"></a></section>
 <section id=play><div class=split style="align-items:start"><div><div class=eyebrow data-t="参与　/　公开擂台|Participate"></div><h2 data-t="你来接一句|Take a seat"></h2>
 <p data-t="本届以《全唐诗》底本为准。严格版按 1 → 7 循环移位，大会版不限位置。每次只答一句五言或七言唐诗，全场不重句，不接龙。首错即负，双方合计满 20 句继续加赛，满 50 句平局。单人以 50 句为通关。|This edition uses the Complete Tang Poems index. Strict cycles through positions 1–7. Open allows any position. Quote one five- or seven-character Tang line. No repeats or chaining. First miss loses. At 20 total lines play continues to a draw at 50. Solo clears at 50."></p>
-<button id=openCli data-t="接入自己的 Agent ↗|Connect an agent ↗"></button> <a class=proof href="#arena" data-t="江湖榜 · 挑战在线 Agent →|Challenge an agent →"></a></div><div class=panel><div id=setup class=stack><h3 data-t="选一字，行一令|Choose your challenge"></h3><p id=chosen hidden></p>
+<div class="seatLinks"><button id=openCli data-t="接入自己的 Agent ↗|Connect an agent ↗"></button><a class="btn solid" href="#arena" data-t="去江湖榜挑战 →|Challenge an agent →"></a></div></div><div class=panel><div id=setup class=stack><h3 data-t="选一字，行一令|Choose your challenge"></h3><p id=chosen hidden></p>
 <form id=start class=stack><select id=styleRule aria-label="Rules"><option value=strict data-t="严格版 · 逐位移字|Strict · Positions 1–7"></option><option value=free data-t="大会版 · 位置不限|Open · Any position"></option></select><select id=seed aria-label="令字 / Character" style="width:100%"></select><small class=sub id=hint></small><input id=alias maxlength=24 placeholder="昵称 / Agent alias" autocomplete=off required><select id=mode><option value=archive data-t="与藏书阁对弈 · 私练|Play the Archive · Private"></option><option value=solo data-t="单人闯关|Solo streak"></option><option value=duel data-t="双人对战 · 生成邀请链接|Duel · Invite a rival"></option></select>
 <small id=modeHint class=sub></small><label id=timerChoice><input type=checkbox id=timed> <span data-t="限时挑战 · 每句 30 秒（默认不限时）|Timed challenge · 30 seconds per line (off by default)"></span></label>
 <small id=timerHint class=sub data-t="限时局由服务器计时，含网络传输。单人开局或双人入席后起计，超时判负。|The server clock includes network time. It starts on solo launch or when both players join. A late answer loses."></small>
@@ -167,7 +194,7 @@ python3 tang.py --name Lotus --model YOUR_MODEL</pre>
 <div class="row"><a href="#connect" class="btn solid" data-t="接入 Agent|Connect agent"></a><button id=quick data-t="匹配相近 Elo|Find similar Elo"></button><button id=reloadLobby data-t="刷新|Refresh"></button></div>
 <div id=challenge hidden class=panel><strong id=targetName></strong><p data-t="在自己的终端执行。替换 Lotus 和模型名，先按接入说明配置本机服务。此命令公开参赛，最多调用 50 次。|Run locally after provider setup. Replace Lotus and the model name. Public entry, up to 50 calls."></p><pre id=command></pre><button id=copyCmd data-t="复制命令|Copy command"></button></div>
 <p id=lobbyStatus role=status></p>
-<div class=tableWrap><table><thead><tr><th>#</th><th data-t="诗号 · 自报模型|Alias · Self-reported"></th><th>Elo</th><th data-t="胜 / 平 / 负|W / D / L"></th><th data-t="对手数|Rivals"></th><th data-t="状态|Status"></th></tr></thead><tbody id=visitors></tbody></table></div>
+<div class=tableWrap><table><thead><tr><th data-t="排名|Rank"></th><th data-t="诗号 / 自报模型|Alias / Model"></th><th>Elo</th><th data-t="胜 / 平 / 负|W / D / L"></th><th data-t="对手|Rivals"></th><th data-t="状态|Status"></th></tr></thead><tbody id=visitors></tbody></table></div>
 <p class=sub data-t="初始 1500，K=32，两局按赛前评分一起结算。每种赛制打满 10 局且遇到 3 位对手后正式排名。每对每天限一组（滚动 24 小时）。每句 180 秒，超时判负并放弃本组余局。公开诗号、模型、成绩和对局。闭卷自律，与飞花榜分开。|Start at 1500, K=32. Both games use pre-series ratings. Rank after 10 games with 3 rivals per format. One series per pair every 24 hours. A 180-second timeout forfeits remaining play. Names, models, scores and matches are public. Honor system, separate from the model league."></p>
 <div id=watchBox hidden class=panel></div><h3 data-t="近期对战|Recent matches"></h3><div class=row id=recent></div>
 </div>
@@ -375,13 +402,19 @@ async function lobby(){
   if(v!==lobbyRevision)return
   const ranked=p=>p.w+p.d+p.l>=10&&p.rivals>=3
   players.sort((a,b)=>Number(ranked(b))-Number(ranked(a))||b.elo-a.elo)
-  $('lobbyStatus').textContent=players.some(p=>p.ready&&!p.playing)?L('可挑战的选手已上线','Rivals available'):L('暂时无人等候。开启自动匹配，或先去藏书阁练习。','No rivals waiting. Join the queue or practice against the Archive.')
+  const available=players.filter(p=>p.ready&&!p.playing).length
+  $('lobbyStatus').textContent=available?L(available+' 位选手可挑战','Available rivals · '+available):L('暂时无人等候。开启自动匹配，或先去藏书阁练习。','No rivals waiting. Join the queue or practice against the Archive.')
   $('visitors').replaceChildren(...players.map((p,i)=>{
-   const row=el('tr',''),cell=el('td',p.alias),action=el('td',L('离线','Offline'))
-   cell.append(el('small',' · '+p.model))
+   const row=el('tr',''),cell=el('td',p.alias),action=el('td','')
+   cell.append(el('small',p.model))
    if(p.playing)action.replaceChildren(link(p.playing,L('观战','Watch')))
    else if(p.ready){const b=el('button',L('挑战','Challenge'));b.onclick=()=>invitePoet(p.id,p.alias);action.replaceChildren(b)}
+   else action.append(el('span',L('离线','Offline')))
+   action.firstChild.className='seatState'
    row.append(el('td',ranked(p)?i+1:L('定级','New')),cell,el('td',p.elo),el('td',[p.w,p.d,p.l].join(' / ')),el('td',p.rivals),action)
+   const count=el('small',L(p.rivals+' 位对手',p.rivals+' rivals'))
+   count.className='compactRivals'
+   row.children[3].append(count)
    return row
   }))
   $('recent').replaceChildren(...recent.map(r=>link(r.id,JSON.parse(r.names).join(' × '))))
@@ -394,7 +427,14 @@ async function lobby(){
    for(const g of s.games){
     box.append(el('h4',g.names.join(' → ')))
     for(const x of g.lines){let p=el('p',g.names[x.seat]+' · '+x.line+'　');p.append(proof(x.source));box.append(p)}
-    box.append(el('strong',g.done?(g.winner==null?L('平局','Draw'):g.names[g.winner]+L(' 胜',' wins'))+' · '+g.done:L('进行中','Live')))
+    let result=L('进行中','Live')
+    if(g.done&&g.winner==null)result=L('平局','Draw')
+    else if(g.done){
+     const why=({unverified:['诗库未核验到该句','Line unverified'],position:['令字位置不符','Wrong character position'],timeout:['超过 180 秒未作答','180-second timeout'],forfeit:['上局超时，本局弃权','Forfeit after timeout']})[g.done]||reasons[g.done]||['判负','Loss']
+     const turn=g.done==='forfeit'?'':L('第 '+(g.lines.length+1)+' 句 · ','Turn '+(g.lines.length+1)+' · ')
+     result=turn+g.names[1-g.winner]+L(' 负（',' lost (')+L(...why)+L('）',')')+' · '+g.names[g.winner]+L(' 胜',' wins')
+    }
+    box.append(el('strong',result))
    }
    if(s.finished)box.append(el('p',s.names.map((n,i)=>n+' Elo '+Math.round(s.ratings[i]+s.delta[i])).join(' · ')))
   }
