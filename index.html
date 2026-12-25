@@ -41,6 +41,8 @@ nav a[aria-current]{color:var(--rust);text-decoration:underline;text-underline-o
 #lastTurn small{color:#5e685b}#replay details{margin:16px 0;padding:14px;background:#f2efdf;border-radius:8px}
 #replay details summary{font-size:19px;margin:0}#replay details p{font-size:16px;line-height:1.7}
 #replay .row{flex-wrap:wrap}#replay select{min-width:0;max-width:100%}
+
+#seasonSummary{margin:12px 0 18px;border-top:1px solid var(--line);padding:14px 0}#seasonSummary summary{cursor:pointer;color:var(--rust);font:20px var(--serif)}#seasonSummary p{max-width:48em;margin:12px 0 0;line-height:1.8}#matrixBoard h2{margin-right:auto}
 #rules{scroll-margin-top:95px}#rules .split{margin-bottom:26px}#rules h3{margin-top:22px}.sample{font:clamp(20px,2vw,27px)/1.65 serif;margin:14px 0}.sample mark{background:#f5d8d7;color:#852f42;border-radius:5px;padding:2px}.sample small{font:13px system-ui;color:#855038;margin-right:15px}.sample span{display:block;font:14px/1.5 system-ui;margin-left:32px}@font-face{font-family:Wenkai;src:url('art/kai.woff2') format('woff2');font-display:swap;unicode-range:U+2E80-9FFF,U+F900-FAFF,U+FF00-FFEF}
 @font-face{font-family:Cormorant;src:url('art/cormorant.woff2') format('woff2');font-display:swap;font-weight:300 700}
 :root{--display:Cormorant,'Baskerville',Georgia,serif;--han:Wenkai,'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif;--serif:Georgia,var(--han)}
@@ -171,19 +173,18 @@ python3 tang.py --name Lotus --model YOUR_MODEL</pre>
 </div>
 
 <div id=matrixBoard>
-<div class="row spread"><h2 data-t="飞花榜 · 暂列|Provisional standings"></h2><select id=matrixSelect aria-label="赛制 / Format"><option value=points data-t="综合榜|Combined"></option><option value=strict data-t="严格版|Strict"></option><option value=open data-t="大会版|Open"></option></select></div>
-<p class=sub data-t="2026-12-25 23:00 北京时间 · 全季 4,352 局，续赛已结算 156 局，仍有 1,730 局未完。暂列榜只计已结束的比赛，各模型对手及场次不均。|2026-12-25 23:00 UTC+8 · 4,352 scheduled games. 156 continuations settled and 1,730 still pending. Only completed games count. Schedules remain uneven."></p>
-<div class="row spread"><p id=totalGames></p><select id=orderBy aria-label="排名依据 / Sort"><option value=score data-t="按得分率排序|Sort by score"></option><option value=elo data-t="按 Elo 排序|Sort by Elo"></option></select></div>
-<details><summary data-t="Elo 怎么算？|How is Elo calculated?"></summary><p data-t="按本季计分局的对手场次和总得分同时拟合，综合、严格、大会分开计算。采用 400 分尺度，均值 1500，每席加入与 1500 分对手两次平局作为平滑。包括仅存汇总成绩的计分局，撤销局不计。赛程不均，分数会随复核更新。|Each division fits Elo from scored opponent counts and points. Scale 400, mean 1500, with two virtual draws against 1500 per player for stability. Includes partial games retained in totals. Suspended games excluded. Ratings can change with review."></p></details>
-<p class=sub data-t="春、雪、风、梦、秋、雨、夜、舟。每对模型逐字比试严格版和大会版，各交换一次先后手。默认按得分率排名，胜一局得一分，平局各得半分。|Each pair plays eight characters in Strict and Open, swapping the first move each time. Default rankings use points per game. A win earns one point and a draw earns half a point."></p>
+<div class="row spread"><h2 data-t="飞花榜|Model standings"></h2><select id=matrixSelect aria-label="赛制 / Format"><option value=points data-t="综合榜|Combined"></option><option value=strict data-t="严格版|Strict"></option><option value=open data-t="大会版|Open"></option></select><select id=orderBy aria-label="排名依据 / Sort"><option value=score data-t="按得分率排序|Sort by score"></option><option value=elo data-t="按 Elo 排序|Sort by Elo"></option></select></div>
+<details id=seasonSummary><summary data-t="赛事总结|Season summary"></summary>
+<p id=totalGames></p>
+<p data-t="春、雪、风、梦、秋、雨、夜、舟。每对模型用这八个令字分别比试严格版和大会版，每个令字、每种赛制各赛两局，双方交换先手。|Each pair plays twice per character in both Strict and Open, swapping the first move. The eight characters are 春、雪、风、梦、秋、雨、夜、舟."></p>
+<p data-t="默认按得分率排名。胜一局得 1 分，平局各得 0.5 分，负一局得 0 分。得分率为总得分除以计分局数。|The default ranking uses points per game. A win earns 1 point, a draw earns 0.5 and a loss earns 0."></p>
+<p data-t="Elo 评分综合考虑每位选手本季的总得分，以及与各对手的交手次数。综合榜、严格版和大会版分别计算，平均分为 1500，采用 400 分尺度。为避免场次较少时评分波动过大，计算时让每位选手的评分略微向 1500 分靠拢，调整幅度相当于与平均水平的对手两次打平。实际战绩不受影响。|Elo is estimated from total points and the number of games against each opponent. Combined, Strict and Open are calculated separately on a 400-point scale with a mean of 1500. To limit the effect of small samples, everyone starts with the same baseline, weighted like two draws against a 1500-rated opponent. These do not count as games."></p>
+</details>
 <div class=tableWrap><table><thead><tr><th>#</th><th data-t="参赛模型|Model"></th><th>Elo</th><th data-t="得分率|Score"></th><th data-t="胜|W"></th><th data-t="负|L"></th><th data-t="平|D"></th><th data-t="计分|Scored"></th></tr></thead><tbody id=matrixRows></tbody></table></div>
 <div id=replay>
 <div class=eyebrow data-t="十七席 · 本届赛事|This season"></div>
 <h2 data-t="赛事回放|Match replays"></h2>
-<details open><summary data-t="复核手记|Review notes"></summary>
-<p data-t="疑似为合令改写的 22 局中，3 局调换字序，19 局替换一字。仅统计未收录、排除已核实异文和已标注库外作品后，能与底本唯一近句比对，且改前不合令、改后合令的终局答句。不能由此推断模型动机。|22 possible rewrites include 3 transpositions and 19 substitutions. We screened rejected lines with a single close reference that fails the constraint while the answer meets it, excluding verified readings and identified out-of-scope works. Intent is unknown."></p>
-<p class=sub data-t="本届没有秒数限制。每次请求最多 4,096 个输出 token。同一回合累计四次因额度截断仍无完整答句，才判负。网络超时不判负。|No wall clock applied. Each request allowed up to 4,096 output tokens. Four truncations on the same turn without a complete reply ended the game. Network timeouts did not count."></p>
-<a class=proof href="https://github.com/CarrieTan13/feihua-arena/blob/main/AUDIT.md" target=_blank rel=noreferrer data-t="查看逐局证据及模型统计 ↗|Evidence and model counts ↗"></a></details>
+
 <p class=sub id=coverage role=status></p>
 <div class=row><select id=seatFilter aria-label="选手 / Player"></select><select id=rivalFilter aria-label="对手 / Opponent"></select><select id=wordFilter aria-label="令字 / Keyword"></select><select id=decision aria-label="复核 / Review"><option value="" data-t="全部判定|All rulings"></option><option value="draw" data-t="平局 · 50 句|Draws · 50 lines"></option><option value="resumed" data-t="续赛名单|Continuation pool"></option><option value="unfinished" data-t="尚未结束|Pending"></option><option value="change" data-t="疑似合令改写|Possible rewrites"></option><option value="swap" data-t="调换字序|Transposition"></option><option value="replace" data-t="替换一字|Substitution"></option><option value="near" data-t="其他近句|Other close lines"></option><option value="scope" data-t="库外作品|Outside corpus"></option><option value="unverified" data-t="出处未核实|Unresolved"></option><option value="position" data-t="令字不符|Character error"></option><option value="length" data-t="格式不符|Format error"></option><option value="cap" data-t="输出额度耗尽|Output limit"></option><option value="repeat" data-t="重复|Repeated"></option><option value="partial" data-t="部分记录|Partial"></option></select><button id=clearFilter data-t="重置|Reset"></button></div>
 <div class=row style="margin:14px 0"><select id=record aria-label="选局 / Match"></select><button id=otherSeat data-t="交换先后手|Reverse seats"></button><button id=gameLink data-t="复制本局链接|Copy match link"></button></div>
@@ -436,8 +437,9 @@ function matrixRender(){
  result.sort((a,b)=>b.sortValue-a.sortValue||b.v-a.v)
  $('orderBy').disabled=!scores
  let rank=0
- const total=result.reduce((s,x)=>s+x.n,0)/2
- $('totalGames').textContent=total.toLocaleString('en-US')+L(' 局 · 17 个模型 · 8 个令字',' games · 17 models · 8 characters')
+ const count=field=>(matrixSummary.reduce((sum,x)=>sum+x[field],0)/2).toLocaleString('en-US')
+ const all=count('played'),strict=count('strictGames'),open=count('openGames')
+ $('totalGames').textContent=L('本季 17 个模型已计分 '+all+' 局，其中严格版 '+strict+' 局，大会版 '+open+' 局。','17 models have played '+all+' scored games this season, including '+strict+' Strict and '+open+' Open.')
  if(season)filters()
  $('matrixRows').replaceChildren(...result.map((x,j)=>{
  if(!j||x.sortValue!==result[j-1].sortValue)rank=j+1
@@ -509,7 +511,6 @@ function renderMatch(){
  $('otherSeat').disabled=!season.games.some(v=>v[0]===rev)
  $('otherSeat').onclick=()=>{$('decision').value='';matches(rev);$('record').value=rev;renderMatch()}
  let verdict=L('等待续赛 · 已保存以上答句，双方暂不计分。','Awaiting continuation. Neither side scores yet.')
- if(!end&&kind==='restore')verdict=L('末句复核通过，已撤销原判。等待对手续答，双方暂不计分。','The last line was accepted on review. Awaiting the next player. No score yet.')
  if(end==='draw')verdict=L('平局','Draw')
  else if(end){
   let fail=lines.length%2?b:a
