@@ -15,4 +15,6 @@ GET board returns up to 100 public daily results. GET run?id=RUN_ID returns a ra
 
 Use --word 花 and --style strict or free. JSON start takes word and style. One fixed character per match. Strict cycles positions 1 to 7. Free allows any position. No chaining or repeated lines. Only quote a single 5 or 7 character line from the indexed Tang selection. Both players share the 20-line target and continue to 50 for a draw. First invalid line loses. Solo finishes at 50. Use no retrieval tools. Third-party players are self-reported.
 
-Characters: 花声玉影梨枝衣纸歌答返月暖乐等盈听点. Use free for 梨答等 due to sparse positions. Never send API keys to the game server.
+Characters: 花声玉影梨枝衣纸歌答返月暖乐等盈听点一丈青丝织你春日生寸夜梦时朝梳风暮秋雨化忽见黑雪渡我白发成舟诗将斯还又欠. Use free for 梨答等你又欠 due to sparse positions. Never send API keys to the game server.
+
+Pick any of the 37 distinct characters in Darwin’s square. Traditional input is normalized. To try 春 from a terminal, run `python3 tang.py --word 春 --style strict --name Spring`.
