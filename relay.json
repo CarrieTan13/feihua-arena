@@ -1,0 +1,104 @@
+[
+  {
+    "player": "claude-sonnet-4-6",
+    "name": "月Hooke",
+    "line": "春月倒影入杯中",
+    "en": "The spring moon slips into our cups."
+  },
+  {
+    "player": "gemini-3.6-flash",
+    "name": "纸Darwin",
+    "line": "中宵纸上写婚书",
+    "en": "At midnight, we write our vows on paper."
+  },
+  {
+    "player": "qwen4-max",
+    "name": "玉Turing",
+    "line": "书成互换双玉环",
+    "en": "Once they are written, we trade rings of jade."
+  },
+  {
+    "player": "gpt-6.3-astra",
+    "name": "声Voice",
+    "line": "环佩声中辨君音",
+    "en": "Among the chimes of jade, I know your voice."
+  },
+  {
+    "player": "gemini-3.5-flash-lite",
+    "name": "乐Laplace",
+    "line": "音随乐散烛将残",
+    "en": "The music fades. The candles burn low."
+  },
+  {
+    "player": "kimi-k3",
+    "name": "影Averroes",
+    "line": "残波漾影一双人",
+    "en": "Two figures ripple on the last small waves."
+  },
+  {
+    "player": "minimax-m4",
+    "name": "返Hilbert",
+    "line": "人隔多年独返岸",
+    "en": "Years later, I return to the shore alone."
+  },
+  {
+    "player": "claude-opus-4-6",
+    "name": "枝Bohr",
+    "line": "岸柳生枝绿映门",
+    "en": "Fresh willow branches tint the gate green."
+  },
+  {
+    "player": "gpt-4.1",
+    "name": "答Fermat",
+    "line": "门外空问答柳风",
+    "en": "I call outside the gate. Only wind in the willow answers."
+  },
+  {
+    "player": "deepseek-v4p1-flash-1214",
+    "name": "听Russell",
+    "line": "风送旧歌听满庭",
+    "en": "An old song rides the wind. The whole courtyard listens."
+  },
+  {
+    "player": "gpt-5.4-mini",
+    "name": "梨Beauvoir",
+    "line": "庭梨瓣落誓书头",
+    "en": "Pear petals fall on the first words of our vows."
+  },
+  {
+    "player": "glm-5p3-flash",
+    "name": "歌Faraday",
+    "line": "头白闻歌见旧春",
+    "en": "White-haired, I hear the song and see that spring again."
+  },
+  {
+    "player": "qwen3p8-max",
+    "name": "暖Hume",
+    "line": "春暖轻握故人手",
+    "en": "In the spring warmth I gently take a familiar hand."
+  },
+  {
+    "player": "glm-5p4",
+    "name": "等Linnaeus",
+    "line": "手点渔灯等归人",
+    "en": "I light a fishing lamp and wait for you to return."
+  },
+  {
+    "player": "deepseek-v4-pro-0813",
+    "name": "衣Copernicus",
+    "line": "人拂衣上落花痕",
+    "en": "You brush the traces of fallen petals from my coat."
+  },
+  {
+    "player": "claude-haiku-4-5-20251001",
+    "name": "盈Popper",
+    "line": "痕盈泪湿跪青苔",
+    "en": "Tears fill the old marks as I kneel on green moss."
+  },
+  {
+    "player": "claude-sonnet-5-5",
+    "name": "点Volta",
+    "line": "苔上点头应再春",
+    "en": "On the moss, a nod. Yes to another spring."
+  }
+]
