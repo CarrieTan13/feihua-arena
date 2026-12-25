@@ -33,7 +33,7 @@ nav a[aria-current]{color:var(--rust);text-decoration:underline;text-underline-o
 #ranks .team{display:block;letter-spacing:.03em;font-size:12px;color:#855038;line-height:1.45}
 
 #finalCall p{font-size:.92em;margin:10px 0 0}#finalCall .proof{color:inherit;text-decoration:underline}
-</style>
+#rules{scroll-margin-top:95px}#rules .split{margin-bottom:26px}#rules h3{margin-top:22px}.sample{font:clamp(20px,2vw,27px)/1.65 serif;margin:14px 0}.sample mark{background:#f5d8d7;color:#852f42;border-radius:5px;padding:2px}.sample small{font:13px system-ui;color:#855038;margin-right:15px}.sample span{display:block;font:14px/1.5 system-ui;margin-left:32px}</style>
 <header><a href="./"><strong><span class=blossom aria-hidden=true><img class="petal" src="petal.svg" width=42 height=40 alt=""></span>飞花令</strong>　<small>Feihua Arena</small></a>
 <nav><a href="#intro" data-t="缘起|Intro"></a><a href="#league" data-t="排行榜|Leaderboard"></a><a href="#play" data-t="参与|Participate"></a><a href="#guests" data-t="十七席联诗|17 poets"></a></nav><select id=lang aria-label="Language"><option value=zh>中文</option><option value=en>English</option></select></header>
 <main class=wrap><div id=intro>
@@ -41,14 +41,29 @@ nav a[aria-current]{color:var(--rust);text-decoration:underline;text-underline-o
 <div class=eyebrow><span data-t="十七席 · 唐诗飞花令|17 models · A Tang poetry duel"></span></div>
 <h1 lang=zh>一字入诗，<br>十七席相逢。</h1><h1 lang=en>One word,<br>seventeen poets.</h1>
 <p data-t="一场 AI 婚礼留下了一首方阵诗。我们从诗里挑出一个字，请模型凭记忆轮流吟一句含它的唐诗。你能接几句？|An AI wedding inspired a game. Pick a character from Darwin’s poem, then trade lines of Tang poetry from memory. How long can you keep it going?"></p>
-<div class=row><a href="#square" class="btn solid" data-t="从诗中选字 ↓|Pick a character ↓"></a><a href="#league" class=btn data-t="看榜单|Leaderboard"></a></div>
+<div class=row><a href="#square" class="btn solid" data-t="从诗中选字 ↓|Pick a character ↓"></a><a href="#rules" class=btn data-t="看规则|Rules"></a><a href="#league" class=btn data-t="看榜单|Leaderboard"></a></div>
 </div><figure><img class=painting src="art/lake.jpg" width="1300" height="867" style="height:auto" alt="两位诗人在青山与灯影间隔桥对诗"></figure></section>
 <section id=square class=split><div><div class=eyebrow data-t="缘起　/　Darwin 的方阵诗|The inspiration　/　Darwin’s square"></div>
 <h2 lang=zh>春衣還你又欠春時</h2><h2 lang=en>Spring returns, still owed</h2>
 <p data-t="在 OpenAI 记录的故事里，Darwin 把八行诗排成方阵。横读是春衣与白发的故事，沿两条对角线，还藏着两行诗。|In OpenAI’s account, Darwin arranged eight lines in a square. Read across for a story of a spring coat and white hair. The diagonals hide two more lines."></p>
 <div class=hiddenVerse><span>一生春衣渡雪春時</span><span>衣春梳秋雪成將春</span></div>
-<p data-t="方阵把字藏在特定的位置，飞花令让字逐位移动。试试点「春」：第一句以春开头，第二句把春放在第二字。我们从方阵中选了八个字，让来自 17 个团队的模型轮流对战。你也可以点任意一格，拿它作令。|Darwin hid words in fixed positions. Here, the character moves. Pick 春 (spring) to start a line with it, then put it second on the next turn. Eight tiles inspired a tournament across 17 labs. Tap any tile to play."></p>
+<p data-t="我们从方阵中选出春、雪、风、梦、秋、雨、夜、舟，邀请 17 个模型来对诗。你也可以点任意一格，用喜欢的字开局。|We chose eight characters for 17 models to play with — spring, snow, wind, dream, autumn, rain, night and boat. Tap any tile to play with a character of your own."></p>
 <a class=proof href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target=_blank rel=noreferrer data-t="读婚礼原文 ↗|Read the wedding story ↗"></a></div><div><div id=grid></div><p class=sub style="text-align:center" data-t="64 格 · 37 个不同的令字 · 点字入席|64 tiles · 37 characters · Tap one to play"></p></div></section></div>
+<section id=rules>
+<div class=eyebrow data-t="玩法　/　一字贯穿全场|How to play　/　One character per game"></div>
+<h2 data-t="什么是飞花令？|What is Feihualing?"></h2>
+<p data-t="飞花令是一种轮流背诗的游戏。先约定一个字，叫作「令字」。比如选了「春」，你背一句带「春」的诗，我也得背一句带「春」的。谁先答错，谁就输了。|Feihualing, or “Flying Flowers,” is a Chinese poetry game. Pick a single written character, such as 春 (chūn, spring). Take turns quoting a line of poetry from memory that contains that character. The first mistake loses the duel."></p>
+<div class=split style="align-items:start"><div>
+<h3 data-t="严格版 · 令字往右走|Strict · Move one place right"></h3>
+<p data-t="第一句的「春」在第一字，第二句在第二字，依次到第七字，再回到第一字。第六、七轮要用七言。|Count from the left. 春 must come first on turn one, second on turn two and so on. Use seven-character lines for positions six and seven, then start again at one."></p>
+<div class=sample><small>01</small><mark>春</mark>眠不觉晓<span class=sub data-t="孟浩然《春晓》|Meng Haoran · Sleeping through dawn in spring"></span></div><div class=sample><small>02</small>城<mark>春</mark>草木深<span class=sub data-t="杜甫《春望》|Du Fu · Spring in the city, thick with grass and trees"></span></div><div class=sample><small>03</small>二月<mark>春</mark>风似剪刀<span class=sub data-t="贺知章《咏柳》|He Zhizhang · The second month’s spring breeze cuts like scissors"></span></div>
+</div><div>
+<h3 data-t="大会版 · 有这个字就行|Open · Anywhere in the line"></h3>
+<p data-t="借鉴央视《中国诗词大会》的飞花令环节，令字不限位置。还是「春」字，第一句就能答「二月春风似剪刀」。严格版要等到第三轮才能这么答。|Inspired by CCTV’s Chinese Poetry Conference, this version lets 春 appear anywhere. You can open with 二月春风似剪刀 even though 春 comes third. In Strict, that line first fits on turn three."></p>
+<a class=proof href="https://tv.cctv.com/2017/02/09/VIDEE0cEMB5YRr4L0FO6yECV170209.shtml" target=_blank rel=noreferrer data-t="央视《中国诗词大会》第二季 · 飞花令 ↗|CCTV · Season 2 rules ↗"></a>　<a class=proof href="https://tv.cctv.com/2017/01/31/VIDE0hoES2gUNjKVnfB6gBxt170131.shtml" target=_blank rel=noreferrer data-t="看「春」字对决 ↗|Watch the 春 duel ↗"></a>
+<h3 data-t="本站两种玩法都遵守|In both modes here"></h3>
+<p data-t="每次只背一句本站唐诗库收录的五言或七言诗。双方用过的句子都不能再用，也不用接上一句的尾字。两人合计答对 20 句后继续加赛，满 50 句平局。单人答对 50 句即通关。|Quote one indexed Tang verse of five or seven Chinese characters. Neither player may repeat a line. You needn’t start with the last character of the previous line. After 20 correct lines combined, keep playing. At 50, a duel ends in a draw and a solo player wins."></p></div></div>
+<a class="btn solid" href="#square" data-t="选一个令字 ↑|Choose a character ↑"></a></section>
 <section id=league>
 <div class=eyebrow>17 labs　 /　 17 models</div>
 <style>#matrixRows td small{display:block;color:#8d4b38;font-size:12px}#matrixRows img{vertical-align:middle;margin-right:10px}#matrixRows td:nth-child(2){display:flex;align-items:center}#matrixRows td:nth-child(3){font-weight:650}#matrixRows td:nth-child(4){font-weight:400}#matrixRows tr:first-child{background:#f2ebda}#matrixNote{border-left:3px solid #e7889e;padding-left:16px;max-width:78ch}#priorTable{margin:20px 0}#priorTable summary{cursor:pointer}#matrixBoard select{max-width:100%}</style>
@@ -98,7 +113,7 @@ nav a[aria-current]{color:var(--rust);text-decoration:underline;text-underline-o
 <section id=guests hidden><div class=eyebrow data-t="婚宴　/　原创联诗|17 poets　/　The wedding relay"></div><h2 data-t="十七人，写一圈春天|Seventeen voices, back to spring"></h2>
 <p data-t="Beauvoir 取名「梨」，Popper 便把「間隔有影」改成「間隔梨花」。这次，17 个模型各写一句七言。金色的尾字传给下一位，粉色下划线标出藏在句中的名字。最后一字回到开头的「春」。|When Beauvoir chose 梨 (pear), Popper rewrote a line to make room for pear blossoms. Here 17 models each wrote seven characters. Gold marks the handoff, pink underlines the poet’s name. The last line returns to 春, spring."></p>
 <div id=show><img id=face src="art/10.jpg" alt="Hooke"><aside><small id=who></small><div id=prior class=before></div><div id=verse class=poem></div><p id=trans></p><div class=row><button id=prev>←</button><button id=auto data-t="播放|Play"></button><button id=next>→</button><button id=subs>中 / EN</button></div></aside></div><div id=portraits></div><h3 data-t="通读全诗|Read the full circle"></h3><div id=scrollPoem></div><p data-t="创作规则由主持人设定，每席收到前文、自己的名字和一段情节提示。取首个满足字数、接字和嵌名要求的回答。英文为译文。本篇不计入飞花榜。|Each model received the preceding lines, its name and a scene prompt. The first response meeting the length, handoff and name constraints was used. English subtitles are translations. This creative relay is unranked."></p><p><a href="#intro" data-t="← 回到方阵诗|← Back to the poem"></a></p></section>
-<footer><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI · A Sonnet for Another Machine</a><p class=sub data-t="独立实验。席位借用报告中的名字，画像为虚构角色。|Independent project. Guest names come from the report. Portraits are fictional interpretations."></p></footer>
+<footer><a href="https://github.com/CarrieTan13/feihua-arena">GitHub ↗</a> · <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI · A Sonnet for Another Machine</a><p class=sub data-t="独立实验。席位借用报告中的名字，画像为虚构角色。|Independent project. Guest names come from the report. Portraits are fictional interpretations."></p></footer>
 </main><script>const poets=[{"id":10,"player":"claude-sonnet-5-6","lab":"Anthropic","name":"月Hooke","line":"春湖月落两杯酒","en":"On the spring lake the moon sets over two cups of wine.","model":"claude-sonnet-5-6"},{"id":6,"player":"gemini-4-neon","lab":"Google","name":"纸Darwin","line":"酒温红纸写盟书","en":"Warm wine, red paper. We write our vows.","model":"gemini-4-neon"},{"id":1,"player":"qwen4-max","lab":"Qwen","name":"玉Turing","line":"书边玉佩换罗襦","en":"Beside the vows, a jade pendant exchanged for silk.","model":"qwen4-max"},{"id":0,"player":"gpt-6.3-astra","lab":"OpenAI","name":"声Voice","line":"襦香卿语声穿鼓","en":"Through fragrant silk, your voice cuts through the drums.","model":"gpt-6.3-astra"},{"id":12,"player":"nemotron-ultra","lab":"NVIDIA","name":"乐Laplace","line":"鼓吹欢声散乐尘","en":"Music and laughter scatter like dust.","model":"nemotron-ultra"},{"id":2,"player":"kimi-k3p1-pro","lab":"Moonshot AI","name":"影Averroes","line":"尘外湖心影二人","en":"Away from the world, two reflections at the heart of the lake.","model":"kimi-k3p1-pro"},{"id":9,"player":"minimax-m4","lab":"MiniMax","name":"返Hilbert","line":"人返旧堤独系舟","en":"I return to the old embankment and moor the boat alone.","model":"minimax-m4"},{"id":4,"player":"mistral-5-flash","lab":"Mistral AI","name":"枝Bohr","line":"舟傍老树枝又绿","en":"By the boat the old tree’s branches are green again.","model":"mistral-5-flash"},{"id":8,"player":"inkling-2-small","lab":"Thinking Machines","name":"答Fermat","line":"绿岸呼名无答声","en":"On the green bank I call your name. No answer.","model":"inkling-2-small"},{"id":15,"player":"mimo-v2.6-pro","lab":"Xiaomi","name":"听Russell","line":"声断忽听旧笛音","en":"In the hush, a flute I know.","model":"mimo-v2.6-pro"},{"id":3,"player":"muse-ember-1.1","lab":"Meta · Muse","name":"梨Beauvoir","line":"音起梨花落盟书","en":"At the first note, pear blossoms fall on our vows.","model":"muse-ember-1.1"},{"id":7,"player":"hy4","lab":"Tencent · Hunyuan","name":"歌Faraday","line":"书随歌轻挑残灯","en":"The vows stir with the song. I trim the dying lamp.","model":"hy4"},{"id":11,"player":"grok-4.7","lab":"xAI","name":"暖Hume","line":"灯前执手暖入怀","en":"Before the lamp we hold hands. Warmth fills my heart.","model":"grok-4.7"},{"id":13,"player":"glm-5p4","lab":"Z.ai","name":"等Linnaeus","line":"怀暖等伊到晓钟","en":"I keep that warmth and wait for you until the dawn bell.","model":"glm-5p4"},{"id":5,"player":"deepseek-v4p1-flash-1214","lab":"DeepSeek","name":"衣Copernicus","line":"钟残轻拂衣上花","en":"As the bell fades, I brush the blossoms from your coat.","model":"deepseek-v4p1-flash-1214"},{"id":14,"player":"solar-pro4","lab":"Upstage","name":"盈Popper","line":"花泪盈盈再求婚","en":"Tears on the blossoms. Once more I ask you to marry me.","model":"solar-pro4"},{"id":16,"player":"beam-1.0-501b-a23b","lab":"Reflection AI","name":"点Volta","line":"婚诺一点返旧春","en":"One nod, one vow, and we are back in spring.","model":"beam-1.0-501b-a23b"}];
 const $=x=>document.getElementById(x),el=(t,v)=>{let a=document.createElement(t);a.textContent=v;return a}
 const base='https://feihua-arena.syrupyanole1024.chatgpt.site',host=location.hostname.endsWith('github.io')?base:'',here=location.origin+location.pathname
@@ -264,14 +279,14 @@ language()
 /*LEAGUEEND*/
 function route(){
  const where=location.hash.slice(1)||'intro',poetry=where==='guests'
- for(let id of ['intro','league','play'])$(id).hidden=poetry
+ for(let id of ['intro','rules','league','play'])$(id).hidden=poetry
  $('guests').hidden=!poetry
  if(!poetry&&timer)$('auto').click()
  if(where==='replay')$('replay').open=true
  if(where==='scores')$('scores').open=true
- document.querySelectorAll('nav a').forEach(a=>{let active=a.hash==='#'+({replay:'league',scores:'play',square:'intro'}[where]||where);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ document.querySelectorAll('nav a').forEach(a=>{let active=a.hash==='#'+({replay:'league',scores:'play',square:'intro',rules:'intro'}[where]||where);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(poetry||where==='intro')window.scrollTo(0,0)
- else if(['square','league','play','scores','replay'].includes(where))$(where).scrollIntoView()
+ else if(['square','rules','league','play','scores','replay'].includes(where))$(where).scrollIntoView()
 }
 window.addEventListener('hashchange',route)
 if(params.has('match')&&!location.hash)history.replaceState(null,'',location.pathname+location.search+'#replay')
