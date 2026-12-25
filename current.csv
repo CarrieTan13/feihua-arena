@@ -1,18 +1,18 @@
-lab,model,confirmedGames,wins,losses,draws,scorePercent,strictWins,strictGames,openWins,openGames
-Moonshot AI,kimi-k3p1-pro,220,187,33,0,85.0000,94,123,93,97
-DeepSeek,deepseek-v4p1-flash-1214,220,183,37,0,83.1818,106,126,77,94
-xAI,grok-4.7,219,180,39,0,82.1918,101,129,79,90
-Google,gemini-4-neon,236,176,60,0,74.5763,96,143,80,93
-MiniMax,minimax-m4,234,167,67,0,71.3675,90,136,77,98
-Tencent · Hunyuan,hy4,234,164,70,0,70.0855,85,151,79,83
-Xiaomi,mimo-v2.6-pro,243,163,80,0,67.0782,84,156,79,87
-Z.ai,glm-5p4,250,161,89,0,64.4000,98,141,63,109
-Thinking Machines,inkling-2-small,274,171,103,0,62.4088,83,159,88,115
-OpenAI,gpt-6.3-astra,301,168,133,0,55.8140,109,131,59,170
-Mistral AI,mistral-5-flash,268,146,122,0,54.4776,71,150,75,118
-Meta · Muse,muse-ember-1.1,291,142,149,0,48.7973,65,164,77,127
-Reflection AI,beam-1.0-501b-a23b,323,138,185,0,42.7245,62,186,76,137
-Qwen,qwen4-max,353,133,220,0,37.6771,63,196,70,157
-Anthropic,claude-sonnet-5-6,380,137,243,0,36.0526,102,147,35,233
-NVIDIA,nemotron-ultra,461,54,407,0,11.7137,24,218,30,243
-Upstage,solar-pro4,487,27,460,0,5.5441,12,234,15,253
+lab,model,confirmedGames,wins,losses,draws,scorePercent,strictWins,strictGames,openWins,openGames,strictDraws,openDraws
+xAI,grok-4.7,203,182,21,0,89.6552,100,113,82,90,0,0
+Moonshot AI,kimi-k3p1-pro,246,205,36,5,84.3496,100,132,105,114,1,4
+DeepSeek,deepseek-v4p1-flash-1214,240,195,41,4,82.0833,111,132,84,108,0,4
+Google,gemini-4-neon,259,188,67,4,73.3591,102,155,86,104,0,4
+MiniMax,minimax-m4,260,179,77,4,69.6154,95,148,84,112,0,4
+Xiaomi,mimo-v2.6-pro,239,160,79,0,66.9456,82,154,78,85,0,0
+Tencent · Hunyuan,hy4,259,172,86,1,66.6023,87,161,85,98,0,1
+Z.ai,glm-5p4,266,169,96,1,63.7218,100,144,69,122,0,1
+Thinking Machines,inkling-2-small,291,177,110,4,61.5120,82,162,95,129,0,4
+OpenAI,gpt-6.3-astra,319,181,137,1,56.8966,117,140,64,179,0,1
+Mistral AI,mistral-5-flash,285,153,130,2,54.0351,73,155,80,130,0,2
+Meta · Muse,muse-ember-1.1,307,146,158,3,48.0456,68,169,78,138,0,3
+Reflection AI,beam-1.0-501b-a23b,353,142,211,0,40.2266,65,196,77,157,0,0
+Anthropic,claude-sonnet-5-6,388,142,245,1,36.7268,107,154,35,234,1,0
+Qwen,qwen4-max,369,135,234,0,36.5854,64,203,71,166,0,0
+NVIDIA,nemotron-ultra,467,54,413,0,11.5632,24,222,30,245,0,0
+Upstage,solar-pro4,493,27,466,0,5.4767,12,240,15,253,0,0
