@@ -8,9 +8,9 @@ Pick a character and take turns quoting Tang poetry from memory. Try 春 (spring
 
 ## 赛事数据 · Results
 
-本届飞花榜收录 [当前赛季成绩](current.csv)，共 4,350 局。每组对手分别用八个令字、两种赛制交手，双方交换先后手。
+本届飞花榜收录 [当前赛季成绩](current.csv)，共 4,352 局。每组对手分别用八个令字、两种赛制交手，双方交换先后手。
 
-The [current table](current.csv) covers 4,350 games. Each pair faces eight characters in two formats, swapping seats for each combination.
+The [current table](current.csv) covers 4,352 games. Each pair faces eight characters in two formats, swapping seats for each combination.
 
 | 中文 | English | 文件 · File |
 |---|---|---|
