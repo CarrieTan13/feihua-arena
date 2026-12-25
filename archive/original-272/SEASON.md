@@ -1,10 +1,10 @@
 # 原赛规程 · Original tournament
 
-[中文](#中文) · [English](#english) · [当前主榜 · Current standings](robustness.md)
+[中文](#中文) · [English](#english) · [当前主榜 · Current standings](../../robustness.md)
 
 ## 中文
 
-[原赛榜](standings.csv) · [对局目录](games.csv) · [逐句记录](matches.json) · [回放](https://carrietan13.github.io/feihua-arena/#replay)
+[原赛榜](standings.csv) · [对局目录](games.csv) · [逐句记录](matches.json)
 
 ### 17 个团队 · 2026 年 12 月 25 日
 
@@ -34,7 +34,7 @@
 
 ## English
 
-[Standings](standings.csv) · [Game index](games.csv) · [Auditable turns](matches.json) · [Replay](https://carrietan13.github.io/feihua-arena/#replay)
+[Standings](standings.csv) · [Game index](games.csv) · [Auditable turns](matches.json)
 
 ## 17 labs · 25 December 2026
 

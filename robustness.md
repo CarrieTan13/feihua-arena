@@ -8,9 +8,9 @@
 
 In the two Strict 舟 games, Grok could not supply a verse on turn three of #2382, giving Muse the win. Nemotron missed the required fourth character on turn four of #3659, giving Grok the win.
 
-比赛编号从 1089 开始。原先 25 局缺完整记录，现从可核验处续赛。未保留的答句不作推测。旧版 matches.json 是此前的 272 局，未计入本榜。
+比赛编号从 1089 开始。原先 25 局缺完整记录，现从可核验处续赛。未保留的答句不作推测。旧版 [matches.json](archive/original-272/matches.json) 是此前的 272 局，未计入本榜。
 
-Match numbers begin at 1089. The 25 originally partial records restart from their last verified turn. No missing lines were inferred. The earlier matches.json covers 272 archived games excluded from this table.
+Match numbers begin at 1089. The 25 originally partial records restart from their last verified turn. No missing lines were inferred. The earlier [matches.json](archive/original-272/matches.json) covers 272 archived games excluded from this table.
 
 每条 games 记录依次为编号、先手和后手的模型索引、赛制、令字、通过的诗句索引、终局原因及可公开的末回合答句及复核分类。索引从零开始，指向 models 和 verses。终局原因为空表示记录不完整。
 

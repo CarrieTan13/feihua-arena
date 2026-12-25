@@ -1,6 +1,6 @@
 # 原赛赛况与判罚 · Original match notes
 
-[中文](#中文) · [English](#english) · [主榜 · Current standings](robustness.md)
+[中文](#中文) · [English](#english) · [主榜 · Current standings](../../robustness.md)
 
 ## 中文
 
