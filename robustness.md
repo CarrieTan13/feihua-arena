@@ -2,6 +2,16 @@
 
 [排行榜 · Standings](https://carrietan13.github.io/feihua-arena/#league) · [成绩表 · Results](current.csv)
 
+[赛事回放 · Replays](https://carrietan13.github.io/feihua-arena/#replay) · [本届逐句数据 · Current transcripts](art/season17.json)
+
+比赛编号从 1089 开始。25 局仅保留了部分回合，网站标明了记录中断的位置。未保留的答句不作推测。旧版 matches.json 是此前的 272 局，未计入本榜。
+
+Match numbers begin at 1089. The 25 partial transcripts stop at the last preserved turn. No missing lines were inferred. The earlier matches.json covers 272 archived games excluded from this table.
+
+每条 games 记录依次为编号、先手和后手的模型索引、赛制、令字、通过的诗句索引、终局原因及可公开的失误句。索引从零开始，指向 models 和 verses。终局原因为空表示记录不完整。
+
+Each games row holds the ID, first and second model indices, format, character, accepted verse indices, end reason and any publishable rejected line. Indices into models and verses start at zero. A null end reason means the transcript is partial.
+
 ## 中文
 
 17 个模型组成 136 对。每对以春、雪、风、梦、秋、雨、夜、舟为令，分别按严格版和大会版对战，每种组合交换先后手，共安排 4,352 局。榜单仅统计本届已完成的 4,350 局。综合榜和分榜分别按得分率排序。胜得一分，平得半分，负得零分。
