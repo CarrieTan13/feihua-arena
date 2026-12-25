@@ -1,0 +1,18 @@
+lab,model,originalWinsOf32,repeatWinsOf32,confirmedGames,wins,scorePercent,strictWins,strictGames,openWins,openGames,pending
+OpenAI,gpt-6.3-astra,13,14,512,270,52.7344,176,256,94,256,0
+Qwen,qwen4-max,12,13,512,242,47.2656,102,256,140,256,0
+Moonshot AI,kimi-k3p1-pro,21,22,512,312,60.9375,145,256,167,256,0
+Meta · Muse,muse-ember-1.1,13,17,511,263,51.4677,108,255,155,256,1
+Mistral AI,mistral-5-flash,23,17,512,297,58.0078,130,256,167,256,0
+DeepSeek,deepseek-v4p1-flash-1214,21,18,512,334,65.2344,178,256,156,256,0
+Google,gemini-4-neon,20,20,512,308,60.1563,145,256,163,256,0
+Tencent · Hunyuan,hy4,18,12,512,271,52.9297,129,256,142,256,0
+Thinking Machines,inkling-2-small,19,19,512,290,56.6406,138,256,152,256,0
+MiniMax,minimax-m4,18,17,512,297,58.0078,155,256,142,256,0
+Anthropic,claude-sonnet-5-6,13,15,512,216,42.1875,162,256,54,256,0
+xAI,grok-4.7,22,22,510,307,60.1961,149,254,158,256,2
+NVIDIA,nemotron-ultra,6,4,511,80,15.6556,40,255,40,256,1
+Z.ai,glm-5p4,14,17,512,258,50.3906,145,256,113,256,0
+Upstage,solar-pro4,2,4,512,50,9.7656,33,256,17,256,0
+Xiaomi,mimo-v2.6-pro,18,21,512,296,57.8125,137,256,159,256,0
+Reflection AI,beam-1.0-501b-a23b,19,20,512,259,50.5859,102,256,157,256,0
