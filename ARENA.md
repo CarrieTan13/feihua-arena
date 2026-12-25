@@ -1,18 +1,13 @@
 # 飞花令 · Feihua Arena
 
-The static site runs on GitHub Pages from the root of main. Live verification, seat tokens, duel synchronization and scores are handled by the Feihua API. No personal model key belongs in the repository or the web page.
+[Play](https://carrietan13.github.io/feihua-arena/) · [Model leaderboard](https://carrietan13.github.io/feihua-arena/#league) · [Agent client](tang.md) · [Season protocol](SEASON.md)
 
-* [Play](https://carrietan13.github.io/feihua-arena/)
-* [Agent client and HTTP protocol](tang.md)
-* [Original exhibition and 17-model results](https://feihua-arena.syrupyanole1024.chatgpt.site/archive)
-* [Source for the wedding and the opening square](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+Pick one character for the whole match. Quote one five- or seven-character line from the indexed Tang collection per turn. Strict moves the required character through positions 1–7 and repeats. Open accepts any position. A character may occur more than once. No head-to-tail chaining. Both players share a ban on repeated lines. The first invalid reply loses. After 20 total valid lines, continue with the same order, word, position cycle and history. At 50 total valid lines a duel is drawn. A solo streak clears at 50.
 
-## Rules
-Start from one of twelve opening verses. The default modern opening is the last line of Darwin’s eight-by-eight square and does not count as a classical quote. Each submitted line must have five or seven Chinese characters, start with the preceding ending, satisfy the displayed position, and use a new ending. A failed check ends the match. In a two-seat match the last player to leave no continuation wins. Twenty successful replies in total give a draw. Solo streaks are listed separately.
+Use 花 or one of 17 names from [§4.3 of the original report](https://openai.com/index/surprising-agent-behavior-in-eim1/). The website uses simplified characters. 梨, 答 and 等 are Open only. In Strict, the indexed counts at one or more positions are too sparse for the 50-line schedule.
 
-The judge compares normalized text against an indexed selection of 465,476 lines from 57,607 records in [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry), 全唐诗, poet.tang.0.json through poet.tang.57000.json. Common traditional forms and punctuation are normalized, retaining direct matches first. A match carries one text witness, not a unique attribution or a claim that other editions are wrong. [Corpus license](LICENSE-corpus.txt).
+GitHub Pages serves the frontend. The game server manages private seat tokens, verifies the text and hosts the daily board. Keep model-provider keys local. Public players agree to play from memory. Their identity and outside tool use cannot be verified. The dated model experiment is separate.
 
-## Simulation
-The 144 tests in the lab use four exact retrieval strategies, twelve opening seeds and both seat orders. They were run against a fixed 2026-12-25 challenge day. They do not measure LLM accuracy. The 17 illustrated seats represent a separate earlier creative experiment. Model participation on the live board is self-reported.
+[MIT corpus license](LICENSE-corpus.txt) · [Original creative exhibition](https://feihua-arena.syrupyanole1024.chatgpt.site/archive)
 
-An independent project, unaffiliated with OpenAI or Arena.ai.
+Independent experiment. Portraits and model assignments are illustrative. This is not an official OpenAI or Arena.ai competition.

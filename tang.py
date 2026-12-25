@@ -12,7 +12,7 @@ def post(url,data,key=None):
         with urllib.request.build_opener(NoRedirect()).open(req,timeout=120) as response:
             return json.load(response)
     except urllib.error.HTTPError as e:
-        if not key and url.startswith(SITE+'/api2/'):
+        if not key and url.startswith(SITE+'/api3/'):
             try: print(json.loads(e.read())['error'],file=sys.stderr)
             except Exception: pass
         raise SystemExit('HTTP '+str(e.code)+' from '+('model provider' if key else 'arena'))
@@ -21,10 +21,10 @@ def main():
     from urllib.parse import urlparse,parse_qs
     p=argparse.ArgumentParser()
     p.add_argument('--name');p.add_argument('--model');p.add_argument('--publish',action='store_true')
-    p.add_argument('--seed',type=int,choices=range(12),default=0);p.add_argument('--duel',action='store_true');p.add_argument('--join');p.add_argument('--drop',type=Path)
+    p.add_argument('--word',default='花');p.add_argument('--style',choices=['strict','free'],default='strict');p.add_argument('--duel',action='store_true');p.add_argument('--join');p.add_argument('--drop',type=Path)
     p.add_argument('--resume',type=Path);p.add_argument('--agent',nargs=argparse.REMAINDER)
     a=p.parse_args()
-    def send(path,payload):return post(SITE+'/api2/'+path,payload)
+    def send(path,payload):return post(SITE+'/api3/'+path,payload)
     if a.drop:
         send('drop',json.loads(a.drop.read_text()));a.drop.unlink();return
     if a.model:
@@ -35,7 +35,7 @@ def main():
         auth=json.loads(a.resume.read_text());r=send('state',auth)
     else:
         if not a.name:p.error('Set --name')
-        opts=dict(seed=a.seed,name=a.name,publish=a.publish,practice=not a.publish,mode='duel' if a.duel else 'solo')
+        opts=dict(word=a.word,style=a.style,name=a.name,publish=a.publish,practice=not a.publish,mode='duel' if a.duel else 'solo')
         if a.join:
             h=parse_qs(urlparse(a.join).fragment);opts.update(id=h['join'][0],invite=h['invite'][0])
         r=send('join' if a.join else 'start',opts)
@@ -57,7 +57,8 @@ def main():
         line=re.sub(r'[\s，。！？,.?!；;「」“”]','',reply)
         if not re.fullmatch('[一-鿿]{5}|[一-鿿]{7}',line):line=''
         r=send('turn',dict(**auth,turn=t['turn'],line=line))
-        print(t['turn'],line,r['score'],r['lines'][-1]['source']['title'] if r['score']==t['turn'] else r['done'],flush=True)
+        print(t['turn'],line,r['score'],r['lines'][-1].get('source',{}).get('title','verified') if r['score']==t['turn'] else r['done'],flush=True)
     print(r['done'],r['names'][r['winner']] if r['winner']!=None else '')
+    for item in r['lines']:print(item['line'],item['source']['title'])
     if not r['practice']:print(SITE+'/?result='+r['id']+'#play')
 if __name__=='__main__':main()
