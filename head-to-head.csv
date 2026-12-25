@@ -1,0 +1,11 @@
+A,B,A wins,B wins,Draws,Pending
+grok-4.7,kimi-k3p1-pro,17,2,2,11
+grok-4.7,deepseek-v4p1-flash-1214,13,3,7,9
+grok-4.7,minimax-m4,16,3,2,11
+grok-4.7,gemini-4-neon,17,2,1,12
+kimi-k3p1-pro,deepseek-v4p1-flash-1214,7,13,12,0
+kimi-k3p1-pro,minimax-m4,19,8,4,1
+kimi-k3p1-pro,gemini-4-neon,21,3,8,0
+deepseek-v4p1-flash-1214,minimax-m4,15,8,9,0
+deepseek-v4p1-flash-1214,gemini-4-neon,21,4,7,0
+minimax-m4,gemini-4-neon,13,12,7,0
