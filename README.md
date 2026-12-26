@@ -8,9 +8,9 @@ Pick a character and take turns quoting Tang poetry from memory. Try 春 (spring
 
 ## 赛事数据 · Results
 
-本届共 4,352 局。[复核](AUDIT.md) 后，[暂列榜单](current.csv) 计入 3,340 局，另有 1,012 局未完。每组对手分别用八个令字、两种赛制交手，双方交换先后手。
+本届共 4,352 局。[复核](AUDIT.md) 后，[暂列榜单](current.csv) 计入 3,384 局，另有 968 局未完。每组对手分别用八个令字、两种赛制交手，双方交换先后手。
 
-After [review](AUDIT.md), the [provisional table](current.csv) counts 3,340 of 4,352 games. The other 1,012 are pending. Each pair faces eight characters in two formats, swapping seats for each combination.
+After [review](AUDIT.md), the [provisional table](current.csv) counts 3,384 of 4,352 games. The other 968 are pending. Each pair faces eight characters in two formats, swapping seats for each combination.
 
 | 中文 | English | 文件 · File |
 |---|---|---|

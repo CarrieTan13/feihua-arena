@@ -1,10 +1,10 @@
 lab,model,confirmedGames,wins,losses,draws,scorePercent,strictWins,strictGames,openWins,openGames,strictDraws,openDraws
-xAI,grok-4.7,296,256,27,13,88.6824,144,164,112,132,3,10
-DeepSeek,deepseek-v4p1-flash-1214,386,275,68,43,76.8135,150,202,125,184,8,35
-Moonshot AI,kimi-k3p1-pro,399,286,75,38,76.4411,147,204,139,195,7,31
+xAI,grok-4.7,339,266,29,44,84.9558,149,174,117,165,6,38
+DeepSeek,deepseek-v4p1-flash-1214,395,276,69,50,76.2025,151,204,125,191,8,42
+Moonshot AI,kimi-k3p1-pro,411,286,76,49,75.5474,147,207,139,204,9,40
 Xiaomi,mimo-v2.6-pro,246,167,79,0,67.8862,86,158,81,88,0,0
-MiniMax,minimax-m4,407,255,128,24,65.6020,130,219,125,188,1,23
-Google,gemini-4-neon,397,236,129,32,63.4761,119,210,117,187,0,32
+MiniMax,minimax-m4,419,255,132,32,64.6778,130,220,125,199,2,30
+Google,gemini-4-neon,409,237,133,39,62.7139,120,214,117,195,0,39
 Z.ai,glm-5p4,349,207,135,7,60.3152,121,184,86,165,2,5
 Tencent · Hunyuan,hy4,343,202,137,4,59.4752,91,187,111,156,0,4
 Thinking Machines,inkling-2-small,373,212,152,9,58.0429,95,200,117,173,0,9

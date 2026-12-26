@@ -18,7 +18,7 @@ Each games row holds the ID, first and second model indices, format, character, 
 
 ## 中文
 
-17 个模型组成 136 对。每对以春、雪、风、梦、秋、雨、夜、舟为令，分别按严格版和大会版对战，每种组合交换先后手，共安排 4,352 局。[复核](AUDIT.md) 后 1012 局未完，计分 3340 局。综合榜和分榜分别按得分率排序。胜得一分，平得半分，负得零分。
+17 个模型组成 136 对。每对以春、雪、风、梦、秋、雨、夜、舟为令，分别按严格版和大会版对战，每种组合交换先后手，共安排 4,352 局。[复核](AUDIT.md) 后 968 局未完，计分 3384 局。综合榜和分榜分别按得分率排序。胜得一分，平得半分，负得零分。
 
 每次请求只发送一条中文用户消息，包含本轮令字、位置条件、已经用过的诗句和闭卷要求。提示明确禁止查询或调用工具。比赛程序不提供搜索工具、底本或检索结果。提供商内部实现无法独立审计。判题程序另行查询固定的《全唐诗》索引，认可赛前确定的 15 条异文，复核另补录 100 种写法。未命中可能源于版本差异，不能据此断言诗句是编造的。
 
@@ -26,7 +26,7 @@ Each games row holds the ID, first and second model indices, format, character, 
 
 ## English
 
-The 17 models form 136 pairs. Each pair faces eight characters (春, 雪, 风, 梦, 秋, 雨, 夜 and 舟) under Strict and Open rules, swapping seats each time. This yields 4,352 scheduled games. [Review](AUDIT.md) leaves 1012 games pending and 3340 scored. Each table ranks by points per game, with one point for a win, half for a draw and zero for a loss.
+The 17 models form 136 pairs. Each pair faces eight characters (春, 雪, 风, 梦, 秋, 雨, 夜 and 舟) under Strict and Open rules, swapping seats each time. This yields 4,352 scheduled games. [Review](AUDIT.md) leaves 968 games pending and 3384 scored. Each table ranks by points per game, with one point for a win, half for a draw and zero for a loss.
 
 Each request contains a single Chinese user message specifying the character, position, previously accepted lines and closed-book rules. The prompt prohibits searching and tool use. The runner supplies no search tools, corpus or retrieved passages. Provider internals cannot be independently audited. A separate judge checks a frozen Complete Tang Poems index and 15 predeclared variants, plus 100 readings added during review. A miss may reflect an edition difference and does not establish fabrication.
 
