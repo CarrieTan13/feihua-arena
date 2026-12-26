@@ -1,10 +1,10 @@
 # 飞花榜复核 · Season review
 
-2026-12-26 13:24 UTC+8 · [暂列榜单 · Standings](current.csv) · [逐局数据 · Replays](art/season17.json) · [首次复核 · First review](https://github.com/CarrieTan13/feihua-arena/blob/e56344f365ea3c9548752b221c7429240b438a03/AUDIT.md)
+2026-12-26 14:53 UTC+8 · [暂列榜单 · Standings](current.csv) · [逐局数据 · Replays](art/season17.json) · [首次复核 · First review](https://github.com/CarrieTan13/feihua-arena/blob/e56344f365ea3c9548752b221c7429240b438a03/AUDIT.md)
 
-全季 4,352 局。首次复核撤销 1,855 局，二次查证另撤销 6 局，另有 25 局缺终局记录。共 1,886 局从最后可核实的答句续赛，已结算 1,627 局。保留原双方、先后手、位置和已用句。只计有终局的 4,093 局，其中 227 局双方共接满 50 句，各得半分。剩余 259 局不计胜负，不以服务错误判负。已完成的对局分布不均，排名可能受选择偏差影响。
+全季 4,352 局。首次复核撤销 1,855 局，二次查证另撤销 6 局，另有 25 局缺终局记录。共 1,886 局从最后可核实的答句续赛，已结算 1,629 局。保留原双方、先后手、位置和已用句。只计有终局的 4,095 局，其中 227 局双方共接满 50 句，各得半分。剩余 257 局不计胜负，不以服务错误判负。已完成的对局分布不均，排名可能受选择偏差影响。
 
-Of 4,352 scheduled games, the first review overturned 1,855 endings, a second review overturned six more, and 25 lacked final records. Continuations preserve the two players, order, required position and accepted history. Of these 1,886 games, 1,627 have settled. The table counts 4,093 recorded results including 227 draws at 50 lines. Each draw earns half a point per side. The other 259 are excluded. Service errors never decide a game. The uneven schedule may bias rankings.
+Of 4,352 scheduled games, the first review overturned 1,855 endings, a second review overturned six more, and 25 lacked final records. Continuations preserve the two players, order, required position and accepted history. Of these 1,886 games, 1,629 have settled. The table counts 4,095 recorded results including 227 draws at 50 lines. Each draw earns half a point per side. The other 257 are excluded. Service errors never decide a game. The uneven schedule may bias rankings.
 
 ## 合令改写候选 · Possible constraint-driven rewrites
 
@@ -24,8 +24,8 @@ Exclude identified works outside the corpus and verified readings. Test a two-ch
 | hy4 | 239 | 0 | 0 |
 | inkling-2-small | 216 | 0 | 8 |
 | minimax-m4 | 148 | 0 | 2 |
-| claude-sonnet-5-6 | 275 | 0 | 1 |
-| grok-4.7 | 39 | 0 | 2 |
+| claude-sonnet-5-6 | 276 | 0 | 1 |
+| grok-4.7 | 40 | 0 | 2 |
 | nemotron-ultra | 452 | 2 | 6 |
 | glm-5p4 | 195 | 0 | 13 |
 | solar-pro4 | 485 | 0 | 1 |
@@ -103,7 +103,7 @@ Counts include all accepted occurrences in this snapshot. An attested reading do
 | 沉舟侧畔千帆过 | 沈舟侧畔千帆过 | 173 | [刘禹锡 · 酬乐天扬州初逢席上见赠](https://www.guwendao.net/shiwenv_f6c40e3d4893.aspx) |
 | 秋风吹渭水 | 秋风生渭水 | 141 | [贾岛 · 忆江上吴处士](https://m.pinshiwen.com/zhiyan/qgmj/20220701346629.html) |
 | 枫叶荻花秋瑟瑟 | 枫叶荻花秋索索 | 140 | [白居易 · 琵琶引](https://www.guwendao.net/mingju/juv_335eb9c93107.aspx) |
-| 梦入神山教神妪 | 梦入坤山教神妪 | 134 | [李贺 · 李凭箜篌引](https://www.guwendao.net/mingju/juv_612367c0dadd.aspx) |
+| 梦入神山教神妪 | 梦入坤山教神妪 | 135 | [李贺 · 李凭箜篌引](https://www.guwendao.net/mingju/juv_612367c0dadd.aspx) |
 | 春来发几枝 | 秋来发故枝 | 120 | [王维 · 相思](https://www.guwendao.net/mingju/juv_e177c49daa30.aspx) |
 | 雪净胡天牧马还 | 雪净遥天牧马还 | 118 | [高适 · 塞上听吹笛](https://www.guwendao.net/shiwenv_2f58f416b73b.aspx) |
 | 边秋一雁声 | 秋边一雁声 | 113 | [杜甫 · 月夜忆舍弟](https://www.guwendao.net/shiwenv_ad6f7cfa10c2.aspx) |
@@ -197,6 +197,7 @@ Counts include all accepted occurrences in this snapshot. An attested reading do
 | 肃肃凉风生 | 肃肃凉景生 | 1 | [王勃 · 咏风](https://dict.baidu.com/shici/detail?pid=1cb72b61d6684627be7bc51a7577518c) |
 | 文采风流今尚存 | 文彩风流犹尚存 | 1 | [杜甫 · 丹青引赠曹将军霸](https://www.gushiwen.cn/mingju/juv_2838b888a412.aspx) |
 | 林风纤月落 | 风林纤月落 | 1 | [杜甫 · 夜宴左氏庄](https://www.gushiwen.cn/mingju/juv.aspx?id=d474e1750ff3) |
+| 湘上阴云锁梦魂 | 江上阴云锁梦魂 | 1 | [谭用之 · 秋宿湘江遇雨](https://www.guwendao.net/gushiwen_3b32844917.aspx) |
 | 何处梦刀州 | 缺 / Missing | 0 | [李远 · 送人入蜀](https://www.gushiwenku.cn/shiwen/8f202a6/) |
 
 ## 续赛记录 · Recovery
@@ -219,6 +220,10 @@ The second recovery preserved 3,381 results. Games 3295, 3895 and 4537 had 49 ac
 
 The third recovery preserved 4,065 results. Twenty-one interrupted games resumed from the last verified line. This includes turn 35 of #2039, for which usage survived but the answer did not. Retried responses may differ.
 
-未完的 259 局中，258 局涉及 MiMo。计分场次不同，比较得分率时请考虑未完对局的分布。服务错误不作弃权处理。
+未完的 257 局中，257 局涉及 MiMo。计分场次不同，比较得分率时请考虑未完对局的分布。服务错误不作弃权处理。
 
-Of 259 pending games, 258 involve MiMo. Missing games are unevenly distributed, which may affect score rates. Service errors do not count as forfeits.
+Of 257 pending games, 257 involve MiMo. Missing games are unevenly distributed, which may affect score rates. Service errors do not count as forfeits.
+
+第 4887 局第 48 轮，「湘上阴云锁梦魂」有[版本依据](https://www.guwendao.net/gushiwen_3b32844917.aspx)，按「江上阴云锁梦魂」的异文接纳。第 49 轮答「可要五更惊稳梦」，与李商隐《赋得鸡》[所载「晓梦」](https://www.guwendao.net/mingju/juv_409f3bd59670.aspx)不同，未核实此异文。
+
+In game 4887, the [documented reading](https://www.guwendao.net/gushiwen_3b32844917.aspx) beginning with 湘上 was accepted on turn 48. On turn 49, the submission used 稳梦 where the [source](https://www.guwendao.net/mingju/juv_409f3bd59670.aspx) has 晓梦. The submitted version remains unverified.

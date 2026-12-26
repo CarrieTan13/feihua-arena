@@ -1,8 +1,8 @@
 lab,model,confirmedGames,wins,losses,draws,scorePercent,strictWins,strictGames,openWins,openGames,strictDraws,openDraws
-xAI,grok-4.7,488,367,39,82,83.6066,195,246,172,242,26,56
+xAI,grok-4.7,490,368,40,82,83.4694,196,248,172,242,26,56
 DeepSeek,deepseek-v4p1-flash-1214,486,348,78,60,77.7778,181,244,167,242,10,50
 Moonshot AI,kimi-k3p1-pro,490,334,92,64,74.6939,174,249,160,241,15,49
-Xiaomi,mimo-v2.6-pro,254,175,79,0,68.8976,89,161,86,93,0,0
+Xiaomi,mimo-v2.6-pro,255,176,79,0,69.0196,90,162,86,93,0,0
 MiniMax,minimax-m4,492,301,148,43,65.5488,145,249,156,243,2,41
 Google,gemini-4-neon,491,289,157,45,63.4420,139,249,150,242,0,45
 OpenAI,gpt-6.3-astra,498,282,191,25,59.1365,190,249,92,249,19,6
@@ -10,7 +10,7 @@ Z.ai,glm-5p4,492,272,195,25,57.8252,156,250,116,242,5,20
 Thinking Machines,inkling-2-small,489,241,216,32,52.5562,106,246,135,243,0,32
 Tencent · Hunyuan,hy4,491,236,239,16,49.6945,103,250,133,241,0,16
 Mistral AI,mistral-5-flash,494,222,253,19,46.8623,102,250,120,244,0,19
-Anthropic,claude-sonnet-5-6,502,202,275,25,42.7291,167,250,35,252,25,0
+Anthropic,claude-sonnet-5-6,503,202,276,25,42.6441,167,251,35,252,25,0
 Meta · Muse,muse-ember-1.1,495,195,290,10,40.4040,92,250,103,245,0,10
 Reflection AI,beam-1.0-501b-a23b,499,167,324,8,34.2685,76,253,91,246,0,8
 Qwen,qwen4-max,504,151,353,0,29.9603,75,253,76,251,0,0
