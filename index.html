@@ -97,7 +97,10 @@ footer .contact{display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px;marg
 footer{border-top:1px solid var(--line)}
 #matrixRows td small{display:block;color:#855038;font-size:13px}
 #matrixRows img{margin-right:12px}
-#matrixRows td:nth-child(2){display:flex;align-items:center;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#matrixRows td:nth-child(2){vertical-align:middle;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#matrixRows .matrix-model{display:flex;align-items:center;gap:12px;min-width:0}
+#matrixRows .matrix-model img{flex:none;margin:0}
+#matrixRows .matrix-model button{min-width:0;white-space:normal}
 #matrixRows td:nth-child(3){font-weight:600}
 #matrixRows td:nth-child(4){font-weight:400}
 #league .tableWrap{margin-top:22px}
@@ -126,7 +129,7 @@ html[lang=zh] .brand small{font:600 26px/1 var(--display)}
 #replay #matchHead b{white-space:nowrap;font-size:26px}
 #replay #matchLines{max-height:65vh;overflow:auto}
 #replay #matchLines small{font-size:13px}
-@media(max-width:590px){#league .tableWrap table{font-size:12px}#matrixRows td:nth-child(2){min-width:74px;max-width:130px}#league th{font-size:12px}#matrixRows td small{display:none}#matrixRows td img{display:none}#league th,#league td{padding:10px 3px}#replay #record{width:100%;flex-basis:100%}#replay .row>select:not(#record){flex-basis:125px}}
+@media(max-width:590px){#league .tableWrap table{font-size:12px}#matrixBoard .tableWrap table{table-layout:fixed;min-width:338px}#matrixBoard th:first-child{width:18px}#matrixBoard th:nth-child(2){width:auto}#matrixBoard th:nth-child(3){width:36px}#matrixBoard th:nth-child(4){width:50px}#matrixBoard th:nth-child(n+5){width:26px}#matrixBoard th:last-child{width:38px}#matrixRows td:nth-child(2){min-width:0;max-width:none}#league th{font-size:12px}#matrixRows td small{display:none}#matrixRows .matrix-model{gap:5px}#matrixRows .matrix-model img{display:block;width:25px;height:25px}#league th,#league td{padding:10px 3px}#replay #record{width:100%;flex-basis:100%}#replay .row>select:not(#record){flex-basis:125px}}
 </style>
 <header><a class=brand href="#intro"><span class=blossom aria-hidden=true><img class="trail last" src="petal.svg" alt=""><img class=trail src="petal.svg" alt=""><img class=petal src="petal.svg" width=42 height=40 alt=""></span><strong>飞花令</strong><small>Feihua Arena</small></a>
 <nav><a href="#intro" data-t="缘起|Intro"></a><a href="#play" data-t="参与|Participate"></a><a href="#league" data-t="排行榜|Leaderboard"></a><a href="#guests" data-t="十七席联诗|17 poets"></a></nav>
@@ -486,7 +489,7 @@ function matrixRender(){
  let r=el('tr',''),cell=el('td',''),label=el('button',x.model)
  label.title=L('查看该选手的比赛','View matches')
  label.onclick=()=>{loadMatches().then(()=>{if(!season)return; $('seatFilter').value=String(x.i);$('rivalFilter').value='';$('wordFilter').value=$('decision').value='';matches();location.hash='replay';$('replay').scrollIntoView()})}
- label.append(el('small',x.lab));cell.append(portrait(x.i),label)
+ label.append(el('small',x.lab));const identity=el('div','');identity.className='matrix-model';identity.append(portrait(x.i),label);cell.append(identity)
  r.append(el('td',rank),cell,el('td',x.elo),el('td',(100*x.v).toFixed(2)+'%'),el('td',x[k]),el('td',x.n-x[k]-x.draws),el('td',x.draws),el('td',x.n));return r
  }))
 }
