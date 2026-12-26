@@ -620,4 +620,14 @@ if(params.has('word')&&words.includes(params.get('word')))pick(params.get('word'
 else if(join)$('play').scrollIntoView()
 else if(params.has('result'))safe(async()=>{let g=await api('run?id='+encodeURIComponent(params.get('result')));auth=get(g.id);view(g)})
 else if(!params.has('match')&&!params.has('new')){auth=get(params.get('seat')||get('active'));if(auth)poll()}
-</script></html>
+</script>
+<script>
+if(location.origin==='https://carrietan13.github.io' && /^\/feihua-arena\/(index\.html)?$/.test(location.pathname)){
+ window.addEventListener('load',()=>{
+  fetch('https://feihua-arena.syrupyanole1024.chatgpt.site/page-view',{
+   method:'POST',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',keepalive:true
+  }).catch(()=>{})
+ },{once:true})
+}
+</script>
+</html>
